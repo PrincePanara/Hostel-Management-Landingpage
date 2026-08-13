@@ -1,0 +1,50 @@
+/* @import url() FONT IMPORTS MUST ALWAYS BE AT THE VERY TOP OF THIS FILE, ABOVE THE TAILWIND IMPORTS — DO NOT DELETE THIS COMMENT */
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* CRITICAL: THE FOLLOWING TAILWIND IMPORTS MUST NEVER BE DELETED OR REORDERED — DO NOT DELETE THIS COMMENT */
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+/* END TAILWIND IMPORTS — ALL OTHER CSS MUST GO BELOW THIS LINE */
+
+html {
+  scroll-behavior: smooth;
+}
+body {
+  background-color: #fcfbf7;
+  color: #1c1c1a;
+  font-family: Inter, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.grid-bg {
+  background-image: linear-gradient(to right, rgba(226, 224, 213, 0.55) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(226, 224, 213, 0.55) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+.glass {
+  background: rgba(250, 254, 255, 0.72);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+.blob {
+  filter: blur(72px);
+  border-radius: 9999px;
+  opacity: 0.5;
+}
+::selection {
+  background: #ecb37e;
+  color: #1c1c1a;
+}
+*:focus-visible {
+  outline: 2px solid #bb5e3a;
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
