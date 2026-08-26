@@ -43,6 +43,6 @@ export function App() {
         <FinalCTA />
       </main>
       <Footer />
-    </div>);
-
+    </div>
+  );
 }

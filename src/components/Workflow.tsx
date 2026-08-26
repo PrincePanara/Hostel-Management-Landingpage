@@ -45,7 +45,7 @@ export function Workflow() {
           <div className="grid grid-cols-[1.2fr_1fr_1fr] items-center gap-3 border-b border-line px-5 py-4 sm:px-8">
             <p className="text-[12px] font-medium uppercase tracking-[0.16em] text-muted">Before vs after</p>
             <p className="text-[12px] font-medium uppercase tracking-[0.16em] text-muted">Spreadsheets</p>
-            <p className="text-[12px] font-medium uppercase tracking-[0.16em] text-primary">With Havyn</p>
+            <p className="text-[12px] font-medium uppercase tracking-[0.16em] text-primary">With Iceland</p>
           </div>
           {beforeAfter.map((row, i) =>
           <motion.div

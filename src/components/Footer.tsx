@@ -174,6 +174,16 @@ export function Footer() {
             )}
           </div>
         </div>
+
+        {/* Developer Credit */}
+        <div className="mt-8 border-t border-canvas/5 pt-6 flex justify-center w-full">
+          <a href="#" className="group flex items-center gap-2 text-[12px] text-canvas/40 transition-all duration-300 hover:text-canvas/90">
+            <div className="opacity-50 transition-opacity duration-300 group-hover:opacity-100">
+              <img src="/avatar.png" alt="Prince Panara" className="w-5 h-5 rounded-full object-cover" />
+            </div>
+            <span className="font-medium tracking-wide">Made by Prince Panara</span>
+          </a>
+        </div>
       </div>
     </footer>);
 
