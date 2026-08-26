@@ -108,16 +108,10 @@ The landing page is designed with a **mobile-first** approach using Tailwind's r
 - **Tablet (`md`):** Grid expansions and optimized typography scaling.
 - **Desktop (`lg` / `xl`):** Full bento-grid layouts, side-by-side comparisons, and immersive mouse-tracking animations.
 
-## 📸 Screenshots
-
-*(Add screenshots of your application here by uploading them to the repository and linking them.)*
-- `![Hero Section](./public/hero-screenshot.png)`
-- `![Features Grid](./public/features-screenshot.png)`
 
 ## 🔗 Live Demo
 
-*(Insert the link to your live hosted project here when deployed)*
-- **Live URL:** [https://your-deployment-link.com](https://your-deployment-link.com)
+- **Live URL:** [https://icelandhostel.vercel.app/](https://icelandhostel.vercel.app/)
 
 ## ☁️ Deployment
 
