@@ -142,6 +142,4 @@ This will generate an optimized `dist/` folder ready to be served by any static 
 - GitHub: [@PrincePanara](https://github.com/PrincePanara)
 - *Designed and developed with a focus on modern web aesthetics and performance.*
 
-## 📄 License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
